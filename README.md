@@ -4,6 +4,7 @@ Computer Engineering Student
 
 ## Skills
 - Python
+- PHP
 - SQL
 - HTML
 - CSS
@@ -13,10 +14,9 @@ Computer Engineering Student
 
 ## Projects
 - Disease Detection System
-- Cardio Alert Hub Management
+-Crime Record Management system
 - Doctor Appointment Management System
-- Hawala Fraud Detection Research
+h
 
 ## Contact
 Email: yoginilande3@gmail.com
-LinkedIn: Your LinkedIn URL
